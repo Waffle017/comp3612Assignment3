@@ -1,9 +1,9 @@
-Assignment 3: Node APIs
+#Assignment 3: Node APIs
 
-**Overview**
+##**Overview**
 this project is an API for querying Artists, Gallery, and painting data. The data is returned in JSON format
 
-**Built with**
+##**Built with**
 Node Js - JS runtime
 
 Express - routing
