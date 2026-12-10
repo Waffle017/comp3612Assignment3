@@ -23,7 +23,7 @@ paintingsRouter.handlePaintingMinMax(paintingsNested, app);
 paintingsRouter.handlePaintingText(paintingsNested, app);
 paintingsRouter.handlePaintingColour(paintingsNested, app);
 
-let port = process.env.PORT || 8080;
+const port = process.env.PORT || 8080;
 app.listen(port, () => {
  console.log("Server running at port= " + port);
 }); 
